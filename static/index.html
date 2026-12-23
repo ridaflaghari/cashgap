@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>cashgap: profitable, but short of cash</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23172033'/%3E%3Cpath d='M6 13C13 13 18 11 26 6' stroke='%235aa2f5' stroke-width='3.4' fill='none' stroke-linecap='round'/%3E%3Cpath d='M6 13C13 13 18 18 26 26' stroke='%23f47230' stroke-width='3.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/static/styles.css?v=1">
+</head>
+<body>
+<header>
+  <a class="brand" href="/" aria-label="cashgap, start page"><svg viewBox="0 0 34 26" aria-hidden="true"><path class="p" d="M2 11C12 11 21 9 31 3"/><path class="c" d="M2 11C12 11 21 15 31 24"/></svg><span>cashgap</span></a>
+  <form id="search" role="search"><label class="sr" for="q">Company name or ticker</label><input id="q" list="hits" autocomplete="off" spellcheck="false" placeholder="Check a company"><button>Check</button></form>
+  <datalist id="hits"></datalist>
+</header>
+<main id="main" aria-live="polite"></main>
+<div id="tip" role="status" hidden></div>
+<script src="/static/app.js?v=1"></script>
+</body>
+</html>
